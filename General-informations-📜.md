@@ -1,6 +1,8 @@
 # General informations 📜
 
-> When agriF4rm is opened, ur agricultors will farm every minute. So u have to keep the app open to farm ! Since v1.1.0, u can hide the app to an icon tray. ![image](https://user-images.githubusercontent.com/62818208/227775437-aaaf5273-7ec2-4702-8a04-999ad93696dc.png)
+> When agriF4rm is opened, ur agricultors will farm every minute. So u have to keep the app open to farm ! Since v1.1.0, u can hide the app to an icon tray. 
+
+![image](https://user-images.githubusercontent.com/62818208/227775437-aaaf5273-7ec2-4702-8a04-999ad93696dc.png)
 
 
 > Dimensions prices :
