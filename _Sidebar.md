@@ -1,4 +1,4 @@
-# agriF4rm 👨🏼‍🌾 wiki!
+# agriF4rm 👨🏼‍🌾 wiki
 
 <img src="https://github.com/akira-trinity/agriF4rm/blob/main/src/img/agricultureICO.ico">
 
