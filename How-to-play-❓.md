@@ -1,4 +1,4 @@
-# How to play ❗
+# How to play ❓
 
 > ## 1. Create ur first field.
 
