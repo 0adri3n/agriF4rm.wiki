@@ -6,6 +6,7 @@
 
 # Summary
 * ### <a href="https://github.com/akira-trinity/agriF4rm/wiki/How-to-play">How to play ❗</a>
-* ### Length of the game
-* ### How it works
-* ### Contact
+* ### <a href="">General informations 📜</a>
+* ### <a href="">Length of the game ⏲</a>
+* ### <a href="">Code works 👨🏼‍💻</a>
+* ### <a href="">Contact 📬</a>
