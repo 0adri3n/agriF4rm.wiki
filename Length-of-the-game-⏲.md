@@ -12,4 +12,4 @@
 
 ![image](https://user-images.githubusercontent.com/62818208/227775990-cf078dd7-92f9-4e41-9919-b384a29c0505.png)
 
-> Date : 26/03/2023
+> Date : 26/03/2023  | _**Note :** agriF4rm was released on 22/03/2023_
