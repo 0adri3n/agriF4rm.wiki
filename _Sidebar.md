@@ -5,8 +5,8 @@
 # <a href="https://github.com/akira-trinity/agriF4rm/wiki">Home 🏠</a>
 
 # Summary
-* ### <a href="https://github.com/akira-trinity/agriF4rm/wiki/How-to-play">How to play ❗</a>
-* ### <a href="">General informations 📜</a>
-* ### <a href="">Length of the game ⏲</a>
-* ### <a href="">Code works 👨🏼‍💻</a>
-* ### <a href="">Contact 📬</a>
+* ### <a href="https://github.com/akira-trinity/agriF4rm/wiki/How-to-play" target="_blank">How to play ❗</a>
+* ### <a href="" target="_blank">General informations 📜</a>
+* ### <a href="" target="_blank">Length of the game ⏲</a>
+* ### <a href="" target="_blank">Code works 👨🏼‍💻</a>
+* ### <a href="" target="_blank">Contact 📬</a>
